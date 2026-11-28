@@ -1,0 +1,11 @@
+Options -Indexes
+
+<IfModule mod_rewrite.c>
+RewriteEngine On
+
+# Pretty URLs (SEO friendly)
+RewriteRule ^state/([a-z0-9\-]+)/?$ state.php?slug=$1 [L,QSA]
+RewriteRule ^district/([a-z0-9\-]+)/?$ district.php?slug=$1 [L,QSA]
+RewriteRule ^pincode/([0-9]{6})/?$ pincode.php?code=$1 [L,QSA]
+RewriteRule ^office/([0-9]+)(?:/[a-z0-9\-]+)?/?$ office.php?id=$1 [L,QSA]
+</IfModule>

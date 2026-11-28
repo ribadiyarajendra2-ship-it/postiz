@@ -1,0 +1,10 @@
+# Local-testing only — not needed on hosting
+/data/
+/tools/
+/server/
+start-server.bat
+stop-server.bat
+
+# Common
+.DS_Store
+Thumbs.db
